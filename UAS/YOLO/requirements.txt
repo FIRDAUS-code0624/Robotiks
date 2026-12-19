@@ -1,0 +1,10 @@
+# Dependensi utama YOLOE Surveillance & ESP32 Robot Control
+ultralytics>=8.4.0
+opencv-python>=4.8.0
+pyserial>=3.5
+numpy>=1.24.0
+
+# Catatan untuk YOLOE text prompting:
+# - Ultralytics mengunduh torch/torchvision dan komponen text encoder saat instalasi/first run.
+# - Jika muncul error modul CLIP saat memanggil model.get_text_pe(), pasang:
+#   pip install clip-anytorch

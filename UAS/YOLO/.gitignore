@@ -1,0 +1,41 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model weights & text encoder assets
+*.pt
+*.pth
+*.onnx
+mobileclip2_b.ts
+
+# Log surveillance & output lokal
+logs/
+*.csv
+*.log
+
+# Arsip backup & build artifact lokal
+*.zip
+*.rar
+*.7z
+build/
+*.bin
+*.elf
+
+# File sensitif / environment lokal
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
